@@ -1,5 +1,7 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/renkzzz/renkzzz.r-universe.dev
 	branch = HEAD
+[submodule "eefirms"]
+	path = eefirms
+	url = https://github.com/Renkzzz/eefirms
