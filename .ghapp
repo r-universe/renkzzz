@@ -1,0 +1,10 @@
+{
+  "id": 189034020,
+  "created_at": "2026-12-04T14:14:49.000Z",
+  "repository_selection": "selected",
+  "permissions": {
+    "metadata": "read",
+    "statuses": "write"
+  },
+  "repositories": ["Renkzzz.r-universe.dev"]
+}
